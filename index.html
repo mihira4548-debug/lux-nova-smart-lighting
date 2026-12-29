@@ -1,135 +1,60 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUX NOVA | Lighting the Future</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
+<header>
+  <h2>LUX NOVA</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#technology">Technology</a>
+    <a href="#simulation">Simulation</a>
+    <a href="#impact">Our Impact</a>
+  </nav>
+</header>
 
-body {
-  font-family: 'Inter', sans-serif;
-  background: #050b18;
-  color: #f4f8ff;
-  line-height: 1.6;
-}
+<main>
 
-header {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 22px 8%;
-  background: rgba(5, 11, 24, 0.92);
-  backdrop-filter: blur(14px);
-  border-bottom: 1px solid #172b4c;
-}
+  <section id="home" class="hero">
 
-header h2 {
-  color: #66aaff;
-  letter-spacing: 4px;
-  font-size: 22px;
-}
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="lux-nova-intro.mp4" type="video/mp4">
+    </video>
 
-nav {
-  display: flex;
-  gap: 25px;
-  flex-wrap: wrap;
-}
+    <div class="hero-overlay"></div>
 
-nav a {
-  color: #c4d5ef;
-  text-decoration: none;
-  font-size: 13px;
-  transition: 0.3s;
-}
+    <div class="hero-content">
+      <p>THE FUTURE OF STREET LIGHTING</p>
+      <h1>LUX NOVA<br>LIGHTING THE FUTURE.</h1>
+      <p>Intelligent streets. Smarter cities. A brighter tomorrow.</p>
+      <a href="#technology">DISCOVER OUR TECHNOLOGY ↓</a>
+    </div>
 
-nav a:hover {
-  color: #62b5ff;
-}
+  </section>
 
-.hero {
-  min-height: 85vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  padding: 100px 10%;
-  background:
-    radial-gradient(ellipse at 75% 45%, #123b70 0%, transparent 42%),
-    linear-gradient(135deg, #07152c, #050b18 75%);
-}
+  <section id="technology">
+    <h2>Meet the future of lighting.</h2>
+    <p>Introducing LUX NOVA, our smart street lighting project.</p>
+  </section>
 
-.hero p:first-child {
-  color: #65b5ff;
-  letter-spacing: 5px;
-  font-size: 12px;
-  font-weight: 700;
-}
+  <section id="simulation">
+    <h2>Experience smart lighting.</h2>
+    <p>Our interactive street demonstration is coming next.</p>
+  </section>
 
-.hero h1 {
-  font-size: clamp(55px, 10vw, 110px);
-  line-height: 0.98;
-  letter-spacing: -5px;
-  margin: 25px 0;
-  text-shadow: 0 0 35px rgba(50, 140, 255, 0.3);
-}
+  <section id="impact">
+    <h2>A brighter, smarter tomorrow.</h2>
+    <p>Technology designed with efficiency in mind.</p>
+  </section>
 
-.hero p:nth-of-type(2) {
-  color: #b7c8e2;
-  font-size: 17px;
-  margin-bottom: 35px;
-}
+</main>
 
-.hero a {
-  display: inline-block;
-  padding: 15px 25px;
-  color: white;
-  background: #1268c4;
-  border: 1px solid #54aaff;
-  border-radius: 6px;
-  text-decoration: none;
-  font-size: 12px;
-  letter-spacing: 1px;
-  transition: 0.3s;
-}
-
-.hero a:hover {
-  background: #2589f4;
-  box-shadow: 0 0 25px #1268c4;
-  transform: translateY(-3px);
-}
-
-section:not(.hero) {
-  padding: 100px 10%;
-  border-bottom: 1px solid #14233c;
-}
-
-section h2 {
-  color: #80bdff;
-  font-size: clamp(28px, 4vw, 45px);
-  margin-bottom: 15px;
-}
-
-section p {
-  color: #aabbd4;
-}
-
-@media (max-width: 650px) {
-  header {
-    flex-direction: column;
-    gap: 15px;
-  }
-
-  nav {
-    justify-content: center;
-    gap: 15px;
-  }
-
-  .hero h1 {
-    letter-spacing: -2px;
-  }
-}
+<script src="script.js"></script>
+</body>
+</html>
