@@ -1,0 +1,135 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #050b18;
+  color: #f4f8ff;
+  line-height: 1.6;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: rgba(5, 11, 24, 0.92);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid #172b4c;
+}
+
+header h2 {
+  color: #66aaff;
+  letter-spacing: 4px;
+  font-size: 22px;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #c4d5ef;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #62b5ff;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 100px 10%;
+  background:
+    radial-gradient(ellipse at 75% 45%, #123b70 0%, transparent 42%),
+    linear-gradient(135deg, #07152c, #050b18 75%);
+}
+
+.hero p:first-child {
+  color: #65b5ff;
+  letter-spacing: 5px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-size: clamp(55px, 10vw, 110px);
+  line-height: 0.98;
+  letter-spacing: -5px;
+  margin: 25px 0;
+  text-shadow: 0 0 35px rgba(50, 140, 255, 0.3);
+}
+
+.hero p:nth-of-type(2) {
+  color: #b7c8e2;
+  font-size: 17px;
+  margin-bottom: 35px;
+}
+
+.hero a {
+  display: inline-block;
+  padding: 15px 25px;
+  color: white;
+  background: #1268c4;
+  border: 1px solid #54aaff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.hero a:hover {
+  background: #2589f4;
+  box-shadow: 0 0 25px #1268c4;
+  transform: translateY(-3px);
+}
+
+section:not(.hero) {
+  padding: 100px 10%;
+  border-bottom: 1px solid #14233c;
+}
+
+section h2 {
+  color: #80bdff;
+  font-size: clamp(28px, 4vw, 45px);
+  margin-bottom: 15px;
+}
+
+section p {
+  color: #aabbd4;
+}
+
+@media (max-width: 650px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    letter-spacing: -2px;
+  }
+}
